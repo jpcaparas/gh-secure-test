@@ -5,5 +5,5 @@
   "description": "A tiny notes API with deliberate flaws, used to test repository security settings",
   "main": "src/server.js",
   "scripts": { "start": "node src/server.js" },
-  "dependencies": { "express": "4.18.2", "lodash": "4.17.15", "mysql2": "3.9.7" }
+  "dependencies": { "express": "4.22.0", "lodash": "4.18.1", "mysql2": "3.25.0" }
 }
